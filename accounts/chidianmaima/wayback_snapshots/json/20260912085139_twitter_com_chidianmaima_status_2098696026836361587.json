@@ -1,0 +1,171 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2098696019882246144"
+      ]
+    },
+    "author_id": "1784109678953480192",
+    "conversation_id": "2098696026836361587",
+    "created_at": "2026-09-12T08:51:39.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-12T09:51:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2098696026836361587"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/mq9jEE0mFO",
+          "end": 32,
+          "expanded_url": "https://x.com/chidianmaima/status/2098696026836361587/photo/1",
+          "media_key": "3_2098696019882246144",
+          "start": 9,
+          "url": "https://t.co/mq9jEE0mFO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2098696026836361587",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2098696019882246144"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我他妈笑的好难受 https://t.co/mq9jEE0mFO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 487,
+        "media_key": "3_2098696019882246144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSAQ6SSbgAAhV4A.jpg",
+        "width": 1319
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2098696019882246144"
+          ]
+        },
+        "author_id": "1784109678953480192",
+        "conversation_id": "2098696026836361587",
+        "created_at": "2026-09-12T08:51:39.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T09:51:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098696026836361587"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mq9jEE0mFO",
+              "end": 32,
+              "expanded_url": "https://x.com/chidianmaima/status/2098696026836361587/photo/1",
+              "media_key": "3_2098696019882246144",
+              "start": 9,
+              "url": "https://t.co/mq9jEE0mFO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098696026836361587",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2098696019882246144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我他妈笑的好难受 https://t.co/mq9jEE0mFO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-27T06:38:02.000Z",
+        "description": "双向11年💊🔪二号机@luanma7n",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 10,
+                "username": "luanma7n"
+              }
+            ]
+          }
+        },
+        "id": "1784109678953480192",
+        "is_identity_verified": false,
+        "location": "坟墓",
+        "most_recent_tweet_id": "2098696026836361587",
+        "name": "乱",
+        "pinned_tweet_id": "2097026618489442499",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1784109678953480192/1785667049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082386041592594432/sAP7OXp4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 384,
+          "following_count": 113,
+          "like_count": 1003,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 555
+        },
+        "url": "",
+        "username": "chidianmaima",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
